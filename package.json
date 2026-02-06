@@ -11,8 +11,8 @@
   "author": "Daren Tuzi",
   "license": "MIT",
   "dependencies": {
-    "body-parser": "^1.20.2",
-    "express": "^4.19.2",
+    "body-parser": "^1.20.4",
+    "express": "^4.22.1",
     "mongoose": "^8.4.4"
   }
 }
